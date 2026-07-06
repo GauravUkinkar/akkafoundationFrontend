@@ -1,0 +1,135 @@
+.donate-parent {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 150px 0px;
+    background: var(--darkbaiege);
+  
+    .donate-container {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      flex-direction: column;
+      width: 100%;
+      
+      .big-button-box {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap:60px;
+        justify-content: center;
+  
+        .big-button {
+          text-decoration: none !important;
+          cursor: pointer;
+          height: auto;
+          aspect-ratio: 2/1;
+          width: 300px;
+          border-radius: 15px;
+          padding-bottom: 20px;
+          overflow: hidden;
+          position: relative;
+          background-position: center center !important;
+          background-size: cover !important;
+          background-repeat: no-repeat !important ;
+          transition: var(--trans2);
+  
+  
+          &.bigbutton1{
+              background: url("../Img/gallery-page/04.webp");
+          }
+          &.bigbutton2{
+              background: url("../Img/gallery-page/26.webp");
+          }
+          &.bigbutton3{
+              background: url("../Img/gallery-page/50.webp");
+          }
+          &.bigbutton4{
+              background: url("../Img/gallery-page/03.webp");
+          }
+          &.bigbutton5{
+            background: url("../Img/donate/medical2.webp");
+          }
+          &.bigbutton6{
+            background: url("../Img/gallery-page/environment.webp");
+          }
+          
+          h3{
+              z-index: 10;
+              text-decoration: none !important;
+              color: var(--white);
+              position: absolute;
+              bottom: 15px;
+              left: 50%;
+              text-align: center;
+              transform: translateX(-50%);
+              transition: var(--trans2);
+          }
+          &:hover{
+              transform: scale(1.15);
+              transition: var(--trans);
+              
+              h3{
+                  bottom: 50%;
+                  transition: var(--trans);
+                  transform: translateX(-50%) translateY(30%)  scale(1.2);
+              }
+  
+          }
+  
+  
+          &::after {
+            height: auto;
+            width: 100%;
+            display: block;
+            content: "";
+            background: linear-gradient(0deg, black, transparent);
+            position: absolute;
+            top: 0px;
+            left: 0px;
+            aspect-ratio: 2/1 ;
+            transition: var(--trans2);
+          }
+        }
+      }
+    }
+  }
+  
+  
+  
+  @media only screen and (max-width : 1200px) {
+    
+    .big-button-box {
+      width: 100% !important;
+      flex-direction: column;
+      .big-button{
+        width: 60% !important;
+        height: 200px !important;  
+        position: relative;
+        &::after {
+          height: 200px !important;
+          width: 100% !important;}
+  
+      }
+    }
+    
+  }
+  
+  @media only screen and (max-width : 500px) {
+    
+    .big-button-box {
+      width: 100% !important;
+      flex-direction: column;
+      .big-button{
+        width: 100% !important;
+        height: 200px !important;  
+        position: relative;
+        &::after {
+          height: 200px !important;
+          width: 100% !important;}
+  
+      }
+    }
+    
+  }

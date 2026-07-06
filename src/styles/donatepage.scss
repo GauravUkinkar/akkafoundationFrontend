@@ -1,0 +1,122 @@
+.donate-parent {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 50px 0px;
+    background: var(--darkbaiege);
+  
+    .donate-container {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      flex-direction: column;
+      width: 100%;
+      .big-button-box {
+        display: flex;
+        align-items: center;
+        gap: 30px;
+        justify-content: center;
+  
+        .big-button {
+          text-decoration: none !important;
+          height: 200px;
+          width: 200px;
+          border-radius: 15px;
+          padding-bottom: 20px;
+          overflow: hidden;
+          position: relative;
+          background-position: center center !important;
+          background-size: cover !important;
+          background-repeat: no-repeat !important ;
+          transition: var(--trans2);
+  
+  
+          &.bigbutton1{
+              background: url("https://img.freepik.com/free-photo/3d-hand-puts-gold-coin-donation-box_107791-15846.jpg?w=826&t=st=1703485553~exp=1703486153~hmac=3d729e6149a2bc037682f3665e665c28a975bb5358533042b8281a0b7f9902b1");
+          }
+          &.bigbutton2{
+              background: url("https://img.freepik.com/free-photo/3d-hand-puts-gold-coin-donation-box_107791-15846.jpg?w=826&t=st=1703485553~exp=1703486153~hmac=3d729e6149a2bc037682f3665e665c28a975bb5358533042b8281a0b7f9902b1");
+          }
+          &.bigbutton3{
+              background: url("https://img.freepik.com/free-photo/3d-hand-puts-gold-coin-donation-box_107791-15846.jpg?w=826&t=st=1703485553~exp=1703486153~hmac=3d729e6149a2bc037682f3665e665c28a975bb5358533042b8281a0b7f9902b1");
+          }
+          
+          h3{
+              z-index: 10;
+              text-decoration: none !important;
+              color: var(--white);
+              position: absolute;
+              bottom: 15px;
+              left: 50%;
+              transform: translateX(-50%);
+              transition: var(--trans2);
+          }
+          &:hover{
+              transform: scale(1.15);
+              transition: var(--trans);
+              
+              h3{
+                  bottom: 50%;
+                  transition: var(--trans);
+                  transform: translateX(-50%) translateY(30%)  scale(1.2);
+              }
+  
+          }
+  
+  
+          &::after {
+            height: inherit;
+            width: inherit;
+            display: block;
+            content: "";
+            background: linear-gradient(0deg, black, transparent);
+            position: absolute;
+            top: 0px;
+            left: 0px;
+            transition: var(--trans2);
+          }
+        }
+      }
+    }
+  }
+  
+  
+  
+  @media only screen and (max-width : 700px) {
+    
+    .big-button-box {
+      width: 100% !important;
+      flex-direction: column;
+      .big-button{
+        width: 60% !important;
+        height: 200px !important;  
+        position: relative;
+        &::after {
+          height: 200px !important;
+          width: 100% !important;}
+  
+      }
+    }
+    
+  }
+  
+  @media only screen and (max-width : 500px) {
+    
+    .big-button-box {
+      width: 100% !important;
+      flex-direction: column;
+      .big-button{
+        width: 100% !important;
+        height: 200px !important;  
+        position: relative;
+        &::after {
+          height: 200px !important;
+          width: 100% !important;}
+  
+      }
+    }
+    
+  }
+  
+  

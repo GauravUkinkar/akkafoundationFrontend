@@ -1,0 +1,159 @@
+.parent-donate-page {
+  height: 100svh;
+  .cont-donate-page {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    .donate-card-wrapper {
+      width: 80%;
+      height: 500px;
+      display: flex;
+      margin-top: 60px;
+
+      .left-donate {
+        width: 30%;
+        background: linear-gradient(rgba(0, 0, 0, 0.692), rgba(0, 0, 0, 0.692)),
+          url("../extra/_MG_0997.webp");
+        height: 100%;
+        border-radius: 0px;
+      }
+
+      .right-donate {
+        width: 70%;
+        background: var(--darkbaiege);
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        .card {
+          width: 80%;
+          height: auto;
+          background: white;
+          padding: 20px;
+          border-radius: 10px;
+          display: flex;
+          flex-direction: column;
+          gap: 10px;
+
+          .input-wrapper {
+            display: flex;
+            width: 100%;
+            gap: 20px;
+
+            .input-text {
+              display: flex;
+              flex-direction: column;
+              width: 100%;
+            }
+          }
+
+          .donation-amount {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+
+            .radio {
+              display: flex;
+              gap: 20px;
+              align-items: center;
+              justify-content: flex-start;
+              //   flex-wrap: wrap;
+
+              .amount-wrap {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+
+                gap: 10px;
+
+                span {
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                }
+
+                .amount-input {
+                  width: 100%;
+                  padding: 8px;
+                  border-radius: 5px;
+                  border: 1px solid rgba(0, 0, 0, 0.212);
+                }
+              }
+            }
+          }
+
+          .declaration {
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            gap: 5px;
+
+            input {
+              width: 5%;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+            }
+          }
+
+          input {
+            width: 100%;
+            padding: 10px;
+            border-radius: 5px;
+            border: 1px solid rgba(0, 0, 0, 0.212);
+            outline: none;
+          }
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 1110px) {
+  .parent-donate-page {
+    .cont-donate-page {
+      .donate-card-wrapper {
+        width: 100%;
+        .right-donate {
+          .card {
+            width: 90%;
+
+            .donation-amount {
+              .radio {
+                flex-wrap: wrap;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 800px) {
+  .parent-donate-page {
+    height: auto;
+    .cont-donate-page {
+      .donate-card-wrapper {
+        flex-direction: column;
+        width: 100%;
+        height: auto;
+
+        .left-donate {
+          width: 100%;
+          aspect-ratio: 4/3;
+        }
+        .right-donate {
+          width: 100%;
+
+          .card {
+            width: 100%;
+            border-radius: 0px;
+          }
+        }
+      }
+    }
+  }
+}

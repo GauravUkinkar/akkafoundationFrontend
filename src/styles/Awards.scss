@@ -1,0 +1,26 @@
+.awrd_gallery {
+  width: 100%;
+
+  h1{
+   text-align: center;
+   padding-bottom: 20px !important;
+   font-size: 26px;
+  }
+
+  .awrd_gallery_cont {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+
+    .internal_image{
+      width: 350px;
+      height: 400px;
+      background-position: top center;
+      background-size: cover;
+      background-repeat: no-repeat;
+      border-radius: 14px;
+    }
+  }
+}
