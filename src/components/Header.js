@@ -46,8 +46,8 @@ function Header(props) {
                 </Link>
                 <div className="links">
                   <Link to="/">{data.home}</Link>
-                 
-                  <Link >
+
+                  <Link>
                     {" "}
                     {data.about} <FaCaretDown />
                     <div class="submenu-parent">
@@ -74,6 +74,7 @@ function Header(props) {
                           {data.waterconservation}
                         </Link>
                         <Link to="/janjagar-sanvad">{data.janjagarmanch}</Link>
+                        <Link to="/pratham">{data.pratham}</Link>
                       </div>
                     </div>
                   </Link>
@@ -139,33 +140,30 @@ function Header(props) {
                   <Link to="/" onClick={() => settoggle1(false)}>
                     {data.home}
                   </Link>
-            
-                   <div
+
+                  <div
                     className="a"
                     onClick={() => {
                       settoggle3(!toggle3);
                       settoggle2(false);
-                     settoggle(false)
+                      settoggle(false);
                     }}
                   >
                     {data.about}
                     <FaCaretDown />
                     <div className="mobile-submenu-parent">
-                      <div className={toggle3  ? "submenu-accor" : "submenu-mob"}>
+                      <div
+                        className={toggle3 ? "submenu-accor" : "submenu-mob"}
+                      >
                         <Link to="/about" onClick={() => settoggle1(false)}>
                           {data.inner_about}
                         </Link>
                         <Link to="/awards" onClick={() => settoggle1(false)}>
                           {data.inner_awards}
                         </Link>
-                        <Link
-                          to="/founders"
-                          onClick={() => settoggle1(false)}
-                        >
+                        <Link to="/founders" onClick={() => settoggle1(false)}>
                           {data.founders}
                         </Link>
-                       
-                  
                       </div>
                     </div>
                   </div>
@@ -174,7 +172,7 @@ function Header(props) {
                     onClick={() => {
                       settoggle(!toggle);
                       settoggle2(false);
-                      settoggle3(false)
+                      settoggle3(false);
                     }}
                   >
                     {data.ourworks}
@@ -211,6 +209,9 @@ function Header(props) {
                         <Link to="/drushti" onClick={() => settoggle1(false)}>
                           {data.drustiabhiyan}
                         </Link>
+                        <Link to="/pratham" onClick={() => settoggle1(false)}>
+                          {data.pratham}
+                        </Link>
                       </div>
                     </div>
                   </div>
@@ -221,7 +222,7 @@ function Header(props) {
                       props.setphoto(true);
                       props.setvideo(false);
                       settoggle2(!toggle2);
-                      settoggle(false)
+                      settoggle(false);
                     }}
                   >
                     {data.gallery}

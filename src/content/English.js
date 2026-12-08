@@ -15,6 +15,7 @@ const english = [
     drustiabhiyan: "Drushti Abhiyan",
     waterconservation: "Jal Saksharta Rally",
     janjagarmanch: "Jan Jagar Sanvad",
+    pratham: "Pratham",
     gallery: "Gallery",
     photos: "Photos",
     videos: "Videos",
@@ -632,6 +633,11 @@ const english = [
     DP_food_education: "Education",
     DP_food_health: "Health",
     donate_pt_title: "Donate Now",
+
+    //pratham
+    pratham_titles: "About Project PRATHAM",
+pratham_spans: "A Safer Tomorrow, Led by Today's Students",
+pratham_sdisc: "Project PRATHAM is a student-led initiative to make every school first-aid-ready through a peer-led training model. We believe that every student can be a first responder and create a safer, healthier community.",
   },
 ];
 export default english;

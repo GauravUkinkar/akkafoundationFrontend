@@ -50,6 +50,7 @@ import { use } from "react";
 import Loader from "./components/Loader";
 import Awards from "./pages/Awards";
 import Founders from "./pages/Founders";
+import Pratham from "./pages/Pratham";
 
 function App() {
   const [photo, setphoto] = useState(true);
@@ -200,6 +201,7 @@ function App() {
           element={<DonatePage url={url} data={language} />}
         />
         <Route path="/callback" element={<Callback />} />
+        <Route path="/pratham" element={<Pratham data={language} />} />
       </Routes>
       <Footer data={language} />
     </div>

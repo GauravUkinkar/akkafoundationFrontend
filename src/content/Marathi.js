@@ -16,6 +16,7 @@ const marathi = [
     drustiabhiyan: "दृष्टी अभियान",
     waterconservation: "जल साक्षरता रॅली",
     janjagarmanch: "जन जागर संवाद",
+    pratham: "प्रथम",
     gallery: "गॅलरी",
     photos: "फोटो",
     videos: "व्हिडीओ",
