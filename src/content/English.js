@@ -635,9 +635,23 @@ const english = [
     donate_pt_title: "Donate Now",
 
     //pratham
-    pratham_titles: "About Project PRATHAM",
+    pratham: "Project Pratham",
+pratham_main_title: "Project PRATHAM",
+
+pratham_sdisc:
+  "Project PRATHAM is a student-led initiative to make every school first-aid-ready through a peer-led training model. We believe that every student can be a first responder and create a safer, healthier community.",
+
 pratham_spans: "A Safer Tomorrow, Led by Today's Students",
-pratham_sdisc: "Project PRATHAM is a student-led initiative to make every school first-aid-ready through a peer-led training model. We believe that every student can be a first responder and create a safer, healthier community.",
+
+pratham_titles: "About Project PRATHAM",
+
+pratham_latest: "Latest",
+pratham_stats: "Stats",
+pratham_students_trained: "Students Trained",
+pratham_in_pilot: "in Pilot",
+pratham_master_trainers: "Student Master Trainers",
+pratham_mission: "Mission",
+pratham_safer_schools: "Safer Schools",
   },
 ];
 export default english;

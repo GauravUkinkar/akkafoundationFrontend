@@ -5,18 +5,12 @@ import HeroCard from "../components/HeroCard";
 import CountUp from "react-countup";
 import AboutCarousel from "../components/AboutCarousel";
 import { Helmet } from "react-helmet";
-import { FaUsers, FaShieldAlt } from "react-icons/fa";
-import "../styles/Pratham.scss"
+import "../styles/Pratham.scss";
 
 // Pratham Images
-
-// Title banner
 import prathamTitleImg from "../website photos/website photos/pratham8.JPG";
-
-// First section image
 import prathamImg from "../website photos/website photos/pratham1.JPG";
 
-// Slider images
 import img1 from "../website photos/website photos/pratham2.JPG";
 import img2 from "../website photos/website photos/pratham3.JPG";
 import img3 from "../website photos/website photos/pratham4.JPG";
@@ -33,7 +27,9 @@ const Pratham = (props) => {
         <React.Fragment key={index}>
           {/* SEO */}
           <Helmet>
-            <title>Pratham | Akka Foundation</title>
+            <title>
+              {data.pratham_main_title} | Akka Foundation
+            </title>
 
             <meta
               name="keywords"
@@ -42,7 +38,7 @@ const Pratham = (props) => {
 
             <meta
               name="description"
-              content="Project PRATHAM is a student-led initiative to make every school first-aid-ready through peer-led training."
+              content={data.pratham_sdisc}
             />
 
             <link
@@ -51,13 +47,13 @@ const Pratham = (props) => {
             />
           </Helmet>
 
-          {/* Title Banner - pratham8.JPG */}
+          {/* Title Banner */}
           <PageTop
-            text={data.pratham_main_title || "Pratham"}
+            text={data.pratham_main_title || "Project Pratham"}
             url={prathamTitleImg}
           />
 
-          {/* First Section - pratham1.JPG */}
+          {/* First Section */}
           <HeroCard
             align="row"
             url={prathamImg}
@@ -67,58 +63,70 @@ const Pratham = (props) => {
             titleBreak={true}
           />
 
-{/* Latest Stats Section */}
-<div className="pratham-stats-section">
-  <div className="pratham-stats-inner">
+          {/* Latest Stats Section */}
+          <div className="pratham-stats-section">
+            <div className="pratham-stats-inner">
 
-    <h2 className="pratham-stats-heading">
-      Latest <span>Stats</span>
-    </h2>
+              <h2 className="pratham-stats-heading">
+                {data.pratham_latest}
+                {" "}
+                <span>{data.pratham_stats}</span>
+              </h2>
 
-    <div className="pratham-stats-grid">
+              <div className="pratham-stats-grid">
 
-      {/* Students Trained */}
-      <div className="pratham-stat-card">
-        <h3>
-          <CountUp end={1350} duration={3} separator="," />
-        </h3>
-        <p>
-          Students Trained
-          <br />
-          in Pilot
-        </p>
-      </div>
+                {/* Students Trained */}
+                <div className="pratham-stat-card">
+                  <h3>
+                    <CountUp
+                      end={1350}
+                      duration={3}
+                      separator=","
+                    />
+                  </h3>
 
-      {/* Student Master Trainers */}
-      <div className="pratham-stat-card">
-        <h3>
-          <CountUp end={50} duration={3} />
-        </h3>
-        <p>
-          Student Master
-          <br />
-          Trainers
-        </p>
-      </div>
+                  <p>
+                    {data.pratham_students_trained}
+                    <br />
+                    {data.pratham_in_pilot}
+                  </p>
+                </div>
 
-      {/* Mission Safer Schools */}
-      <div className="pratham-stat-card">
-        <h3>
-          <CountUp end={1} duration={3} />
-        </h3>
-        <p>
-          Mission
-          <br />
-          Safer Schools
-        </p>
-      </div>
+                {/* Student Master Trainers */}
+                <div className="pratham-stat-card">
+                  <h3>
+                    <CountUp
+                      end={50}
+                      duration={3}
+                    />
+                  </h3>
 
-    </div>
-  </div>
-</div>
+                  <p>
+                    {data.pratham_master_trainers}
+                  </p>
+                </div>
 
+                {/* Mission Safer Schools */}
+                <div className="pratham-stat-card">
+                  <h3>
+                    <CountUp
+                      end={1}
+                      duration={3}
+                    />
+                  </h3>
 
-          {/* Image Slider - pratham2.JPG to pratham7.JPG */}
+                  <p>
+                    {data.pratham_mission}
+                    <br />
+                    {data.pratham_safer_schools}
+                  </p>
+                </div>
+
+              </div>
+            </div>
+          </div>
+
+          {/* Image Slider */}
           <div
             className="empower-carousel parent"
             style={{ background: "var(--baiege)" }}
@@ -129,6 +137,7 @@ const Pratham = (props) => {
               </div>
             </div>
           </div>
+
         </React.Fragment>
       ))}
     </>
